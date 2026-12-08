@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cascading Dropdown UI Upgrade</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+  <main class="page">
+    <header class="page-heading">
+      <h1>CASCADING DROPDOWN<br>UI UPGRADE</h1>
+      <p>HTML | CSS | JS</p>
+    </header>
+
+    <section class="demo-card basic-card">
+      <h2>BASIC CASCADING UI</h2>
+      <div class="basic-fields">
+        <label class="basic-field"><span>Country</span>
+          <select id="basic-country" aria-label="Basic country"><option value="">Select Country</option></select>
+        </label>
+        <label class="basic-field"><span>State</span>
+          <select id="basic-state" aria-label="Basic state" disabled><option value="">Select State</option></select>
+        </label>
+        <label class="basic-field"><span>City</span>
+          <select id="basic-city" aria-label="Basic city" disabled><option value="">Select City</option></select>
+        </label>
+      </div>
+      <p class="selection-output" id="basic-output" aria-live="polite"></p>
+    </section>
+
+    <div class="follow">FOLLOW FOR MORE UI INSPIRATION</div>
+
+    <section class="demo-card premium-card">
+      <h2>PREMIUM CASCADING UI</h2>
+      <div class="premium-fields">
+        <label class="premium-field">
+          <span class="field-icon"><i class="fa-solid fa-globe"></i></span>
+          <span class="field-content"><span class="floating-label">Country</span>
+            <select id="premium-country" aria-label="Premium country"><option value="">Select Country</option></select>
+          </span>
+          <i class="fa-solid fa-chevron-down select-chevron"></i>
+        </label>
+        <label class="premium-field is-disabled" id="premium-state-wrap">
+          <span class="field-icon"><i class="fa-solid fa-landmark"></i></span>
+          <span class="field-content"><span class="floating-label">State</span>
+            <select id="premium-state" aria-label="Premium state" disabled><option value="">Select State</option></select>
+          </span>
+          <i class="fa-solid fa-chevron-down select-chevron"></i>
+        </label>
+        <label class="premium-field is-disabled" id="premium-city-wrap">
+          <span class="field-icon"><i class="fa-solid fa-location-dot"></i></span>
+          <span class="field-content"><span class="floating-label">City</span>
+            <select id="premium-city" aria-label="Premium city" disabled><option value="">Select City</option></select>
+          </span>
+          <i class="fa-solid fa-chevron-down select-chevron"></i>
+        </label>
+      </div>
+      <p class="selection-output" id="premium-output" aria-live="polite"></p>
+    </section>
+    <footer>BUILT WITH HTML, CSS &amp; JAVASCRIPT</footer>
+  </main>
+  <script src="js/app.js"></script>
+</body>
+</html>
